@@ -68,7 +68,8 @@ EXPORT
 WHAT IS MISSING
 
  - Transitions, captions, copying a look and changing one color everywhere have no buttons. Claude can do them.
- - Projects from After Effects can be opened, but we have not tried this with a real one.
+ - Projects from After Effects: we have tried this with only one real project. It came in with the wrong frame rate, and
+   a camera and some effects were missing. Ion lists what is missing. Check the frame rate yourself.
  - Plugins from After Effects and Premiere don't run in Ion.
  - Ion doesn't work with screen readers.
 
@@ -84,5 +85,3 @@ YOUR PC
 
 We tried Ion on Windows 11 with a GeForce RTX 5070 Ti, and in parts with the much slower graphics unit inside a Ryzen 7
 9800X3D. We tried no other card, no laptop and no Windows 10. If Ion is slow or doesn't start on your PC, tell us.
-
-Not every part of the window was checked again after the last changes, so small things can be wrong there.
