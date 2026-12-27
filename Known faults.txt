@@ -1,0 +1,88 @@
+ION TRIAL COPY: KNOWN FAULTS
+
+You don't have to report these, unless one of them stops your work. Everything else we would like to hear about.
+
+
+YOUR WORK
+
+ - In rare cases Ion closes by itself, and we don't know why yet. Start it again: after some seconds it offers your
+   unsaved work. Save often, and please tell us what you did last.
+ - If the memory of the graphics card is full, for example because of a game, Ion can lose the card. It then starts again
+   by itself with your film. An export that was running has to be started again.
+ - If a film says that a video is missing, press Ctrl I and choose the original file again.
+ - Some movies, such as old AVI files, take about 5 GB of your drive for one minute. Ion asks first when it is much.
+
+
+CLAUDE IN THE CHAT
+
+ - Claude looks at single pictures of the film and not at the movement between them. Play the film yourself.
+ - It can do something else than you meant. Press Ctrl Z and ask again in other words.
+ - In rare cases a change counts twice. Undo it and ask once more.
+ - While Claude works on your next message, a change that waits for your yes can only be dismissed. You can apply it when
+   Claude is done.
+ - If you dismiss a waiting change while Claude works, an older change that waits below it can disappear too. Ask for it
+   again.
+ - A time that stands only in your words may not be kept exactly. Press E and choose the time first.
+
+
+PICTURE
+
+ - Blurred words and soft shapes can show a faint grid or the edge of a box.
+ - Small dark teeth can show where a coin, a word or another flat 3D object lies on the ground.
+ - Films with path tracing can show grain.
+ - Many or detailed 3D objects are slow. With path tracing one picture can take many seconds. Export one second first and
+   see how long it takes.
+ - Without path tracing, objects don't mirror each other, and what lies behind glass is not bent.
+ - If your graphics card has no working Vulkan driver, Ion uses DirectX 12. Path tracing can then take much longer. It is
+   off in new films.
+
+
+DESIGNS FROM FIGMA
+
+ - Ion reads frames that were exported from Figma as SVG. Components, auto layout, variables and prototype links arrive
+   as plain layers without their rules. There is no Figma plugin yet.
+ - A font that is not on your PC is replaced, and Ion says which one.
+ - Some things are left out or look a little different, for example underlines, noise and several shadows on one part.
+   Ion shows a list of them after the import.
+ - What lies outside of a frame's visible area is left out. For a row that scrolls, export the whole row.
+ - Photos in designs have been tried with a file we made ourselves, not yet with one exported from Figma. A photo that
+   serves as a mask doesn't cut.
+ - A frame that was exported without "Include id attribute" loses the names of its layers. Without a photo or text in
+   it, it comes in as a plain drawing. Export it again with it.
+ - A PNG with the same name as a Figma frame is taken for its preview and isn't added. Rename it if you want it as a
+   layer.
+ - Claude reads the layers of a design. It doesn't see the PNG that you exported from Figma.
+ - If you bring in several files at once, or do something else meanwhile, the frame doesn't open by itself. It lies in
+   your film, and its composition is in "Assets". The frame also doesn't open by itself while the film plays or while
+   you type.
+ - There is no place of its own for designs yet. Use Ctrl I or drop the files on the window.
+ - We tried it with three frames of our own. A design by somebody else is new to us, so please tell us how yours looks.
+
+
+EXPORT
+
+ - We have not tried exports on many graphics cards. Watch the finished video once.
+ - H.265 and HDR as MP4 need a graphics card that can write them. If yours can't, use H.264 or ProRes.
+
+
+WHAT IS MISSING
+
+ - Transitions, captions, copying a look and changing one color everywhere have no buttons. Claude can do them.
+ - Projects from After Effects can be opened, but we have not tried this with a real one.
+ - Plugins from After Effects and Premiere don't run in Ion.
+ - Ion doesn't work with screen readers.
+
+
+TOOLS MARKED "EXPERIMENTAL"
+
+Track, Track camera, Stabilize with Keep still on "What is in the square", and Cut out with clicks can be wrong without a
+warning. Look at the whole clip. Cut out with clicks needs Microsoft Visual C++. If it is missing, Ion says so and has a
+button to Microsoft's page.
+
+
+YOUR PC
+
+We tried Ion on Windows 11 with a GeForce RTX 5070 Ti, and in parts with the much slower graphics unit inside a Ryzen 7
+9800X3D. We tried no other card, no laptop and no Windows 10. If Ion is slow or doesn't start on your PC, tell us.
+
+Not every part of the window was checked again after the last changes, so small things can be wrong there.

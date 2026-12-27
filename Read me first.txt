@@ -1,0 +1,69 @@
+ION FOR WINDOWS, TRIAL COPY: THIS IS A TEST PACKAGE
+
+Thank you for trying Ion. Please do not use it for work with a deadline yet. If somebody else wants to try it, do not send
+them this file. Its only place is https://github.com/ionedit/ion
+
+The chat works with your own paid Claude plan (Pro, Max, Ultra, Team or Enterprise), through Claude Code from
+Anthropic. You install that once and sign in there once. The file "Connect an AI.html" shows it step by step. Ion
+never sees your sign-in. What you do in Ion counts toward the limits of your plan.
+
+
+THE FIRST START
+
+Double-click the file that begins with "Ion-Setup". Ion is installed only for you and needs no administrator.
+This copy has no signature yet, so Windows does not know who made it and may stop you once:
+
+- "Windows protected your PC": click "More info". The name of the file has to be the one you were given, and it says
+  "Unknown publisher". If you got it from the page above, click "Run anyway".
+- Your browser says that the file is not often downloaded: you can keep it, if it came from that page.
+- Windows says that Smart App Control blocked it, or there is no "Run anyway": stop here and tell us. There is no way
+  around that for a single program. Please do not switch the protection off for Ion.
+- Your virus scanner names a virus: do not allow it. Send us the name it shows.
+
+Please never switch off any protection of your PC for Ion.
+
+
+UPDATES
+
+Ion looks at the page above once a day for a newer version. It sends no name, no version and nothing about your PC or your
+film. Ion loads a new version only when you click, and installs it only when you click again.
+If a new version does not start: get an older "Ion-Setup" from that page and open it. Your films and settings stay.
+
+
+WHAT YOUR PC NEEDS
+
+We work on Ion on one PC: Windows 11 Pro (22631) with a GeForce RTX 5070 Ti (16 GB, driver 621.14), a Ryzen 7 9800X3D
+and 94 GB of memory. In parts we also tried the graphics unit inside that Ryzen, which is much slower.
+Space: about 250 MB for Ion, and more for your movies and for 3D light.
+Graphics memory: our heaviest film (4K, three 4K movies, seven 3D models) took about 3.6 GB while it played and was
+exported. That was measured with an older copy.
+Not tried: Windows 10, any other graphics card, Intel graphics, laptops, older drivers, PCs with less memory, two
+screens with different scaling, Windows on ARM. We do not know the smallest PC that is enough.
+If it does not start or is slow on your PC, that is worth knowing: write to us.
+
+
+WHERE TO GO FROM HERE
+
+"Start here.txt" leads you through the first half hour. "Known faults.txt" says what does not work well yet, please read
+it before you begin. Both lie beside this file, and what they say also stands on the page above.
+
+
+WHAT WE HAVE NOT TRIED WITH THIS COPY
+
+- Our own tests of the window ran on a Mac, most of them on the last steps before this version. On Windows we
+  have not run all of them.
+- A graphics card whose memory is completely full. We tried that only with older copies.
+- Path tracing on other graphics cards than ours. It is off in new films. If Ion closes when you switch it on, start
+  it again: it then uses a slower way and offers your unsaved work.
+- What the chat says when the internet is gone. We wrote that after Anthropic's pages and have not seen it.
+- A PC with an RTX 3070 or any other card, see above.
+
+H.265 and HDR as MP4 need a graphics card that can write them. If yours can't, use H.264 or ProRes.
+
+
+TELL US WHAT WENT WRONG
+
+Settings, "Help and about", "Report a problem", "Make a report". You see everything that is in the file and can take
+parts out. Save it and send it to support@ionedit.com with one sentence about what you did. Ion sends nothing itself.
+
+To remove Ion: Windows settings, "Installed apps", Ion. The films that you saved stay.

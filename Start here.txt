@@ -1,0 +1,99 @@
+ION: YOUR FIRST HALF HOUR
+
+This is a test copy. Please don't use it for work with a deadline yet. What doesn't work well stands in "Known faults.txt".
+
+
+1. INSTALL
+
+Double-click the file that begins with "Ion-Setup" and press "Install". Windows will warn you, because this copy has no
+signature from a company yet. "Read me first.txt" says what you may see and what to do.
+
+
+2. CONNECT CLAUDE
+
+You need your own paid Claude plan and about ten minutes, once.
+"Connect an AI.html" shows every step. In short:
+ - Install Claude Code from Anthropic and sign in there.
+ - In Ion press Ctrl , and open "AI connections". Choose Claude, "With your Claude plan", and press "Connect".
+Ion never sees your sign-in. What you do in Ion counts toward the limits of your plan.
+
+
+3. YOUR FIRST REQUEST
+
+Ctrl N makes a new project. Ctrl K takes you to the message field. Write what you want, as you would tell a colleague:
+
+    Make a title that says "Good morning" in white on dark blue. It comes in softly from below and stays for two seconds.
+
+Then change one thing at a time. That works better than one long request:
+
+    Make the title 20% larger. Change nothing else.
+
+Good to know:
+ - The model and how hard it thinks are chosen under the message field. "Stop" ends the work at any time.
+ - "Apply directly" puts every change straight into the film. If you want to look first, choose "Ask me first" there.
+ - What you write, and the names, texts and settings of the open film, always go to Anthropic with your message, also
+   those of hidden and locked layers.
+ - Pictures of the film go there only if you allow it. Claude may ask "Let Claude see your film?". Your files are never
+   sent. Without the pictures, Claude can't check how its work looks.
+ - If only a part of the film may change, press E and type or drag the time, for example second 3 to 6. Nothing outside
+   that time is changed. Esc clears it.
+ - If a layer has to stay as it is, select it and press Ctrl L. Nothing changes a locked layer unless you allow it.
+ - You can do everything by hand too. Space plays the film, Ctrl Space finds any tool or effect, F1 shows all shortcuts.
+
+
+4. BRING IN A DESIGN FROM FIGMA
+
+In Figma:
+ a. Click the frame. On the right, under "Export", press + and choose SVG.
+ b. Open the three dots beside it. Switch "Outline text" OFF and "Include id attribute" ON (it is off by default).
+    Both matter: without the ids the layers have no names and the frame can come in as a plain drawing, and with
+    outlined text no words can be changed.
+ c. Press + again and choose PNG, 2x. Then press "Export".
+In Ion:
+ d. Press Ctrl I and choose the SVG, or drop it on the window. The PNG with the same name as the
+    SVG may come along, it doesn't become a layer. Any other PNG does.
+ e. The frame opens as a composition of its own, with all its layers. It also lies in your film, at the playhead.
+    Write in the chat what should move, for example:
+
+    The card comes in from below, then the button lights up.
+
+Several frames at once: the first one lies in your film, the others wait in "Assets" under "Compositions".
+Ctrl Z takes the whole import back.
+The names of your layers in Figma are the names in Ion. Clear names help Claude to find the right part.
+Step c can be left out. The PNG is for you: compare it with what Ion shows.
+If a font is not on your PC, Ion uses another one and says which. Install the font, then bring the design in again.
+
+
+5. UNDO
+
+Ctrl Z takes a change back, also one from Claude. Ctrl Shift Z brings it back again.
+
+
+6. SAVE
+
+Ctrl S. Save often. If Ion ever closes by itself, start it again. After some seconds it asks "Restore unsaved work?".
+Press "Restore", look at the film, and save it.
+
+
+7. EXPORT
+
+Ctrl E. "MP4 · H.264" plays everywhere. "MOV · ProRes" is for other editing programs. You can go on working while it
+runs. Watch the finished video once before you give it to anybody.
+
+
+8. UPDATES
+
+Ion asks github.com shortly after the start and once a day whether there is a newer version. Nothing about you or your
+films is sent, but GitHub sees your internet address, as every web page does. If there is a newer version, open the
+settings (Ctrl ,) and "Help and about". Press "Download" and go on working. Then press "Update and restart". If
+something isn't saved, Ion asks first. Then it closes, updates and opens again with your film. Without your click nothing
+is downloaded or installed.
+
+
+9. SOMETHING WENT WRONG?
+
+Press Ctrl , and open "Help and about". At "Report a problem" press "Make a report". You see everything that goes into it
+and can take parts out. Nothing is sent by itself. Save the file and send it to support@ionedit.com with one sentence
+about what you did just before.
+
+Also tell us what was slow, what you looked for and didn't find, and where Claude did something else than you meant.
