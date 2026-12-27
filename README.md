@@ -1,10 +1,10 @@
-# Ion for Windows: test copy
+# Ion for Windows: alpha
 
 Ion is a motion design app with an AI that works in your film. You tell the AI what to change, or you change it by hand, and you export a finished video.
 
 Ion is not made by Anthropic and has no connection with it.
 
-**This is a test copy.** It has faults, some of them are below. Please don't use it for work with a deadline.
+**This is an alpha: an early test copy, not the first public release.** It has faults, some of them are below. Please don't use it for work with a deadline.
 
 ## Get it
 

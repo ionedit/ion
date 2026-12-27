@@ -1,6 +1,6 @@
 ION: YOUR FIRST HALF HOUR
 
-This is a test copy. Please don't use it for work with a deadline yet. What doesn't work well stands in "Known faults.txt".
+This is an alpha, an early test copy. Please don't use it for work with a deadline yet. What doesn't work well stands in "Known faults.txt".
 
 
 1. INSTALL

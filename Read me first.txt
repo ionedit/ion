@@ -1,4 +1,4 @@
-ION FOR WINDOWS, TRIAL COPY: THIS IS A TEST PACKAGE
+ION FOR WINDOWS, ALPHA: THIS IS A TEST PACKAGE
 
 Thank you for trying Ion. Please do not use it for work with a deadline yet. If somebody else wants to try it, do not send
 them this file. Its only place is https://github.com/ionedit/ion
