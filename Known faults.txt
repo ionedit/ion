@@ -1,4 +1,4 @@
-ION 0.0.1  |  PRE-ALPHA LIMITS
+ION 0.0.2  |  PRE-ALPHA LIMITS
 
 Use a duplicate of your project and its media. Keep a separate backup.
 Updates are manual. Close Ion before replacing an installed copy.
@@ -7,8 +7,11 @@ BOTH PLATFORMS
 
 - The OpenFX host is included. Plugin discovery in the editor is unfinished.
   No third-party plugins or Qwen model are included.
-- Signing in through Codex, Antigravity or Grok Build does not enable chat
-  or film editing through those programs. Some installations are unsupported.
+- Codex needs a verified installation, ChatGPT sign-in and confirmation of
+  isolated tools. See Connect Codex.md for supported builds and setup.
+- Antigravity and Grok Build support sign-in only. Ion cannot yet limit
+  their program tools to the open film and its media library. You can use
+  a separate Gemini or Grok API key. Separate billing applies.
 - Cutouts can lose an edge or follow the wrong object. Review the whole clip.
 - Hardware encoding depends on your system. Test a short export first.
 - Windows and Mac workflows have not all been verified on the same projects.

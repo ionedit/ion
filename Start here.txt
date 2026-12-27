@@ -1,4 +1,4 @@
-ION 0.0.1  |  YOUR FIRST SHORT FILM
+ION 0.0.2  |  YOUR FIRST SHORT FILM
 
 Open the preview as described in Read me first.txt. Use a new project
 and media you can share. Start with five seconds of video or a still image.
@@ -12,7 +12,7 @@ where Ion can find it.
 
 2. TRY CHAT IF YOU WANT TO
 
-See Connect Claude.md in the repository. When Claude Code is connected,
+See Connect Claude.md or Connect Codex.md. After connecting an AI,
 try a small request in a test project.
 
     Make the title 20% larger. Leave the background alone.

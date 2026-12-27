@@ -1,4 +1,4 @@
-# Connect Claude Code to Ion 0.0.1
+# Connect Claude Code to Ion 0.0.2
 
 You can use the editor without signing in. Claude Code chat requires your own installation of Claude Code and an account with access. Usage counts against your account. Ion is independent of Anthropic.
 
@@ -19,4 +19,4 @@ Your message and information about your project, including layer names, text and
 
 ## Other programs
 
-If Ion cannot verify an installation, follow the setup guidance in **AI connections**. Some versions are unsupported. Codex, Antigravity and Grok Build program sign-in does not enable subscription chat or editing in this preview. For the Codex device-code option, enter the code on OpenAI's sign-in page. Never send it to another person.
+If Ion cannot verify an installation, follow the setup guidance in **AI connections**. Some versions are unsupported. For Codex chat and editing, see [Connect Codex](Connect%20Codex.md). Antigravity and Grok Build program sign-in does not enable chat or editing. For the Codex device-code option, enter the code on OpenAI's sign-in page. Never send it to another person.
