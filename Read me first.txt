@@ -1,44 +1,41 @@
-ION 0.0.1  |  PORTABLE EDITOR PRE-ALPHA
+ION 0.0.1  |  PRE-ALPHA FOR EDITORS
 
-Use a copy of a film and its media. Keep your originals and your previous app.
-Avoid work with a deadline. You can edit without connecting an AI.
+Save your work and make a backup of your project and media first.
+You can edit without connecting an AI.
 
-GET THE EDITOR
+GET ION
 
 Open https://github.com/ionedit/ion/releases/tag/v0.0.1
-Under Assets, choose the editor ZIP for Windows x64 or Mac with Apple silicon.
-The FFmpeg and GitHub source archives do not launch Ion.
+Choose the Windows EXE or Mac DMG. You do not need to unzip anything.
 
-The Windows build is unsigned. The Mac build is signed with Developer ID
-and notarized by Apple.
+The Windows installer and app are unsigned. The Mac disk image and app
+are signed with Developer ID and notarized by Apple.
 
-Compare the ZIP's SHA-256 with the digest on the release page before opening it.
-In PowerShell, type Get-FileHash followed by a space and drag in the ZIP.
-In Terminal on Mac, type shasum -a 256 followed by a space and drag in the ZIP.
+Compare the file's SHA-256 with the digest on the release page before opening it.
+In PowerShell, type Get-FileHash followed by a space and drag in the download.
+In Terminal on Mac, type shasum -a 256 followed by a space and drag in the file.
 Press Enter. The 64 characters must match, ignoring upper and lower case.
-If they differ or your system blocks the download or app, stop. Leave security
-protections enabled. Report the file name and the message to support@ionedit.com.
+If they differ or your system blocks the app, leave security protections
+enabled and report the message to support@ionedit.com.
 
 WINDOWS 11, X64
 
-Right-click the ZIP, choose Extract All and use a new writable folder.
-Open Start Ion.exe. Keep the entire folder together, including the Ion folder.
+Quit Ion. Run Ion-Setup-0.0.1-Windows-x64.exe, click Install and start
+Ion from the Start menu. To remove it, use Settings > Apps > Installed apps.
 Cutouts need the Microsoft Visual C++ x64 runtime, version 14.44 or later.
-Keep the preview data folder private. Do not send it as a bug report.
 
-MAC WITH APPLE SILICON, MACOS 15 OR LATER
+If you have Ion 0.3.1, the version numbers have restarted. Setup can replace
+the original installation when you click Install. If Setup reports changed
+files, leave that installation intact. The optional Windows ZIP can run
+separately. Extract the whole ZIP to a new folder and open Start Ion.exe.
 
-Unzip in Finder and open Ion.app from the extracted folder. Keep the app
-intact. If Finder asks to replace an existing copy, cancel and use another
-folder. The Mac preview does not include an Intel build.
+APPLE SILICON, MACOS 15 OR LATER
 
-IF YOU HAVE 0.3.1
+Quit Ion. Open Ion-0.0.1-macOS-arm64.dmg and drag Ion to the
+Applications shortcut. Eject the disk image. Open Ion from Applications.
+If Finder offers to replace an existing copy, keep a backup first.
 
-The numbering restarted. This is a separate manual preview. Leave the old
-installation in place. Close it before starting the preview. Use Open inside
-the preview to select a duplicate project. Use the old app and original project
-if you need to go back. A project saved here may behave differently there.
-Use the release page for future downloads.
+Updates are manual. Use the release page for future downloads.
 
 HELP
 

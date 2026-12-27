@@ -1,7 +1,7 @@
 ION 0.0.1  |  PRE-ALPHA LIMITS
 
 Use a duplicate of your project and its media. Keep a separate backup.
-This preview is a manual download. Keep any earlier installation intact.
+Updates are manual. Close Ion before replacing an installed copy.
 
 BOTH PLATFORMS
 

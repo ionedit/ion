@@ -2,18 +2,16 @@
 
 Ion is a motion design editor. You can animate a title, import video and sound, edit a design from Figma and export a movie. You can work by hand without an AI account.
 
-**Pre-alpha.** Save a copy of your project and its media before you begin. Keep the original and your previous editor. Crashes, lost changes and export failures are possible. Read the [known faults](Known%20faults.txt) before using a real project.
+**Pre-alpha for editors.** Work on a copy of your project and its media. Keep the originals safe. Read the [known issues](Known%20faults.txt) before using a real project.
 
-## [Download Ion 0.0.1](https://github.com/ionedit/ion/releases/tag/v0.0.1)
+## Install Ion 0.0.1
 
-Choose the ZIP for your computer. The source archives contain documentation or FFmpeg source code.
+- [**Windows 11 x64 installer (.exe)**](https://github.com/ionedit/ion/releases/download/v0.0.1/Ion-Setup-0.0.1-Windows-x64.exe) (118.5 MiB) — Run **Ion Setup**, choose **Install**, then open **Ion** from the Start menu.
+- [**Mac disk image (.dmg)**](https://github.com/ionedit/ion/releases/download/v0.0.1/Ion-0.0.1-macOS-arm64.dmg) (118.2 MiB) — On Apple silicon with macOS 15 or later, open the disk image, drag **Ion** to **Applications**, then eject the disk image. Open Ion from Applications.
 
-- [**Windows 11, x64**](https://github.com/ionedit/ion/releases/download/v0.0.1/Ion-0.0.1-Windows-x64.zip) — Choose **Extract All** and put the whole folder somewhere you can write to. Open **Start Ion.exe**. Keep the Ion folder next to the launcher.
-- [**Mac with Apple silicon, macOS 15 or later**](https://github.com/ionedit/ion/releases/download/v0.0.1/Ion-0.0.1-macOS-arm64-notarized.zip) — Unzip the Mac download in Finder. Open **Ion.app** from the extracted folder. Keep it separate from any other copy of Ion.
+**Already using 0.3.1 on Windows?** Version numbering has restarted. Save your work, back up your projects and media, then quit Ion. The Windows installer can replace an unchanged 0.3.1 installation when you click **Install**. If Setup reports changed files, keep that folder intact and use the portable ZIP in a separate folder. Updates are manual.
 
-The Windows build is unsigned. The Mac build is signed with Developer ID and notarized by Apple. If your system blocks the app, leave its protections on. See [Read me first](Read%20me%20first.txt) for download checks and troubleshooting.
-
-**Already using 0.3.1?** The version numbers restarted for these previews. Download 0.0.1 manually and use a separate folder. There is no installer or automatic migration. Open your project copy from inside the preview so your usual file association can stay as it is.
+The Windows installer and app are unsigned. The Mac disk image and app are signed with Developer ID and notarized by Apple. Leave your security protections enabled. See [Read me first](Read%20me%20first.txt) for help. The [release page](https://github.com/ionedit/ion/releases/tag/v0.0.1) has checksums, optional portable ZIPs and FFmpeg sources.
 
 ## Try the editor
 
