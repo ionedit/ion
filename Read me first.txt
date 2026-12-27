@@ -1,69 +1,47 @@
-ION FOR WINDOWS, ALPHA: THIS IS A TEST PACKAGE
+ION 0.0.1  |  PORTABLE EDITOR PRE-ALPHA
 
-Thank you for trying Ion. Please do not use it for work with a deadline yet. If somebody else wants to try it, do not send
-them this file. Its only place is https://github.com/ionedit/ion
+Use a copy of a film and its media. Keep your originals and your previous app.
+Avoid work with a deadline. You can edit without connecting an AI.
 
-The chat works with your own paid Claude plan (Pro, Max, Ultra, Team or Enterprise), through Claude Code from
-Anthropic. You install that once and sign in there once. The file "Connect an AI.html" shows it step by step. Ion
-never sees your sign-in. What you do in Ion counts toward the limits of your plan.
+GET THE EDITOR
 
+Open https://github.com/ionedit/ion/releases/tag/v0.0.1
+Under Assets, choose the editor ZIP for Windows x64 or Mac with Apple silicon.
+The FFmpeg and GitHub source archives do not launch Ion.
 
-THE FIRST START
+The Windows build is unsigned. The Mac build is signed with Developer ID
+and notarized by Apple.
 
-Double-click the file that begins with "Ion-Setup". Ion is installed only for you and needs no administrator.
-This copy has no signature yet, so Windows does not know who made it and may stop you once:
+Compare the ZIP's SHA-256 with the digest on the release page before opening it.
+In PowerShell, type Get-FileHash followed by a space and drag in the ZIP.
+In Terminal on Mac, type shasum -a 256 followed by a space and drag in the ZIP.
+Press Enter. The 64 characters must match, ignoring upper and lower case.
+If they differ or your system blocks the download or app, stop. Leave security
+protections enabled. Report the file name and the message to support@ionedit.com.
 
-- "Windows protected your PC": click "More info". The name of the file has to be the one you were given, and it says
-  "Unknown publisher". If you got it from the page above, click "Run anyway".
-- Your browser says that the file is not often downloaded: you can keep it, if it came from that page.
-- Windows says that Smart App Control blocked it, or there is no "Run anyway": stop here and tell us. There is no way
-  around that for a single program. Please do not switch the protection off for Ion.
-- Your virus scanner names a virus: do not allow it. Send us the name it shows.
+WINDOWS 11, X64
 
-Please never switch off any protection of your PC for Ion.
+Right-click the ZIP, choose Extract All and use a new writable folder.
+Open Start Ion.exe. Keep the entire folder together, including the Ion folder.
+Cutouts need the Microsoft Visual C++ x64 runtime, version 14.44 or later.
+Keep the preview data folder private. Do not send it as a bug report.
 
+MAC WITH APPLE SILICON, MACOS 15 OR LATER
 
-UPDATES
+Unzip in Finder and open Ion.app from the extracted folder. Keep the app
+intact. If Finder asks to replace an existing copy, cancel and use another
+folder. The Mac preview does not include an Intel build.
 
-Ion looks at the page above once a day for a newer version. It sends no name, no version and nothing about your PC or your
-film. Ion loads a new version only when you click, and installs it only when you click again.
-If a new version does not start: get an older "Ion-Setup" from that page and open it. Your films and settings stay.
+IF YOU HAVE 0.3.1
 
+The numbering restarted. This is a separate manual preview. Leave the old
+installation in place. Close it before starting the preview. Use Open inside
+the preview to select a duplicate project. Use the old app and original project
+if you need to go back. A project saved here may behave differently there.
+Use the release page for future downloads.
 
-WHAT YOUR PC NEEDS
+HELP
 
-We work on Ion on one PC: Windows 11 Pro (22631) with a GeForce RTX 5070 Ti (16 GB, driver 621.14), a Ryzen 7 9800X3D
-and 94 GB of memory. In parts we also tried the graphics unit inside that Ryzen, which is much slower.
-Space: about 250 MB for Ion, and more for your movies and for 3D light.
-Graphics memory: our heaviest film (4K, three 4K movies, seven 3D models) took about 3.6 GB while it played and was
-exported. That was measured with an older copy.
-Not tried: Windows 10, any other graphics card, Intel graphics, laptops, older drivers, PCs with less memory, two
-screens with different scaling, Windows on ARM. We do not know the smallest PC that is enough.
-If it does not start or is slow on your PC, that is worth knowing: write to us.
-
-
-WHERE TO GO FROM HERE
-
-"Start here.txt" leads you through the first half hour. "Known faults.txt" says what does not work well yet, please read
-it before you begin. Both lie beside this file, and what they say also stands on the page above.
-
-
-WHAT WE HAVE NOT TRIED WITH THIS COPY
-
-- Our own tests of the window ran on a Mac, most of them on the last steps before this version. On Windows we
-  have not run all of them.
-- A graphics card whose memory is completely full. We tried that only with older copies.
-- Path tracing on other graphics cards than ours. It is off in new films. If Ion closes when you switch it on, start
-  it again: it then uses a slower way and offers your unsaved work.
-- What the chat says when the internet is gone. We wrote that after Anthropic's pages and have not seen it.
-- A PC with an RTX 3070 or any other card, see above.
-
-H.265 and HDR as MP4 need a graphics card that can write them. If yours can't, use H.264 or ProRes.
-
-
-TELL US WHAT WENT WRONG
-
-Settings, "Help and about", "Report a problem", "Make a report". You see everything that is in the file and can take
-parts out. Save it and send it to support@ionedit.com with one sentence about what you did. Ion sends nothing itself.
-
-To remove Ion: Windows settings, "Installed apps", Ion. The films that you saved stay.
+See Start here.txt and Known faults.txt in the repository. For help, send
+your OS, file name and steps to support@ionedit.com. Review any report first.
+Leave passwords, codes, keys, account details and private media out.

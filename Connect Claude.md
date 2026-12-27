@@ -1,42 +1,22 @@
-# Connect Claude to Ion
+# Connect Claude Code to Ion 0.0.1
 
-You talk to Ion, and Claude makes and changes the film. For that Ion uses **your own Claude plan**, through a free program from Anthropic called **Claude Code**. You install it once and sign in there once. Ion never sees your sign-in.
+You can use the editor without signing in. Claude Code chat requires your own installation of Claude Code and an account with access. Usage counts against your account. Ion is independent of Anthropic.
 
-You need a paid Claude plan: Pro, Max, Ultra, Team or Enterprise. What you do in Ion counts toward the limits of your plan. Set aside about ten minutes.
+1. Install Claude Code using [Anthropic's setup instructions](https://code.claude.com/docs/en/setup). The Claude desktop app alone may not provide the command Ion needs.
+2. In Ion, open **AI connections**, choose **Connect an AI** and select **Claude Code**. Start sign-in and follow Anthropic's browser prompts.
+3. If the browser finishes automatically, return to Ion. If it gives you a one-time code, use the instructions below.
+4. Check the connection in Ion before sending a message. If access is refused, check which account you selected and whether it has Claude Code access. Changing accounts can affect Claude Code in other apps.
 
-## 1. Install Claude Code
+**Windows** — Copy the code only when prompted for the sign-in you just started. Click **Paste Claude code** in Ion once. Ion reads the clipboard for this action and forwards the code to the waiting Claude Code process.
 
-1. Press the Windows key and X together. Click **Windows PowerShell** or **Terminal**.
-2. Copy this line from [Anthropic's own guide](https://code.claude.com/docs/en/terminal-guide#windows) into that window and press Enter:
+**Mac** — Follow the Claude Code window. If it asks for a code, paste it there.
 
-   ```
-   irm https://claude.ai/install.ps1 | iex
-   ```
-3. Wait until you read "Claude Code successfully installed!". For a while nothing moves, that is normal. Then close the window.
+Never put a sign-in code into a chat, project or support report. If you cancel or the code expires, start a new sign-in.
 
-Do this also if you already have the Claude app. Ion needs this version.
+## Before sending
 
-## 2. Sign in
+Your message and information about your project, including layer names, text and settings, can go to the selected provider. Hidden or locked layers can still contain sensitive information. Review requests to share pictures. When changing providers, check what conversation history will be shared before you send. Start with a disposable project.
 
-1. Open the window once more. Type `claude` and press Enter. If it is not recognized, paste this line instead:
+## Other programs
 
-   ```
-   & "$env:USERPROFILE\.local\bin\claude.exe"
-   ```
-2. Your browser opens. Sign in with the account that has your plan.
-3. When you read "Login successful", press Enter. If it asks whether you trust a folder, choose no: Ion doesn't need that. Close the window.
-
-## 3. Connect it in Ion
-
-1. Start Ion. If it was open, close it and start it again.
-2. Press Ctrl , and open **AI connections**. Click **Claude**.
-3. "With your Claude plan" is chosen already. Click **Connect**.
-4. Open a film and write a small wish in the chat, for example: `Make the title blue. Change nothing else.`
-
-If something doesn't work, Ion says what is missing. Follow it, then press "Try again".
-
-## What is sent
-
-What you write in the chat, and the names, texts and settings of the open film, also of hidden and locked layers. It goes from Claude Code straight to Anthropic, never through a server of ours. Pictures of the film go there only after your yes.
-
-Whether Anthropic may learn from what you send is a choice in your Claude account, not in Ion. Look there before you use the film of a client.
+If Ion cannot verify an installation, follow the setup guidance in **AI connections**. Some versions are unsupported. Codex, Antigravity and Grok Build program sign-in does not enable subscription chat or editing in this preview. For the Codex device-code option, enter the code on OpenAI's sign-in page. Never send it to another person.

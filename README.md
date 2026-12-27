@@ -1,62 +1,28 @@
-# Ion for Windows: alpha
+# Ion 0.0.1 for Windows and Mac
 
-Ion is a motion design app with an AI that works in your film. You tell the AI what to change, or you change it by hand, and you export a finished video.
+Ion is a motion design editor. You can animate a title, import video and sound, edit a design from Figma and export a movie. You can work by hand without an AI account.
 
-Ion is not made by Anthropic and has no connection with it.
+**Pre-alpha.** Save a copy of your project and its media before you begin. Keep the original and your previous editor. Crashes, lost changes and export failures are possible. Read the [known faults](Known%20faults.txt) before using a real project.
 
-**This is an alpha: an early test copy, not the first public release.** It has faults, some of them are below. Please don't use it for work with a deadline.
+## [Download Ion 0.0.1](https://github.com/ionedit/ion/releases/tag/v0.0.1)
 
-## Get it
+Choose the ZIP for your computer. The source archives contain documentation or FFmpeg source code.
 
-1. Open [Releases](https://github.com/ionedit/ion/releases/latest) and download the file that begins with `Ion-Setup`.
-   Every version there is published by the GitHub account `orenkupe`.
-2. Double-click it. Ion is installed only for you and needs no administrator.
-3. To use the chat, you need Claude Code and a paid Claude plan of your own. Ion uses your own installed and signed-in Claude Code. [Connect Claude](Connect%20Claude.md) shows the steps. With each message, what you write and the names, texts and settings of the open film go to Anthropic. Pictures of the film go there only after your yes.
-4. [Start here](Start%20here.txt) leads you through the first half hour. Where a text names "Connect an AI.html", open [Connect Claude](Connect%20Claude.md).
+- [**Windows 11, x64**](https://github.com/ionedit/ion/releases/download/v0.0.1/Ion-0.0.1-Windows-x64.zip) — Choose **Extract All** and put the whole folder somewhere you can write to. Open **Start Ion.exe**. Keep the Ion folder next to the launcher.
+- [**Mac with Apple silicon, macOS 15 or later**](https://github.com/ionedit/ion/releases/download/v0.0.1/Ion-0.0.1-macOS-arm64-notarized.zip) — Unzip the Mac download in Finder. Open **Ion.app** from the extracted folder. Keep it separate from any other copy of Ion.
 
-**Windows will warn you**, because this copy has no signature from a company yet.
+The Windows build is unsigned. The Mac build is signed with Developer ID and notarized by Apple. If your system blocks the app, leave its protections on. See [Read me first](Read%20me%20first.txt) for download checks and troubleshooting.
 
-- "Windows protected your PC": click "More info". The file has to begin with `Ion-Setup`, and it says "Unknown publisher". If you downloaded it from this page, click "Run anyway".
-- Your browser says that the file is not often downloaded: you can keep it, if it came from this page.
-- If Smart App Control blocks it, or there is no "Run anyway", there is no way around that for a single program. Please don't switch the protection off for Ion. Write to us instead.
-- If your virus scanner names a virus, don't allow it. Send us the name it shows.
+**Already using 0.3.1?** The version numbers restarted for these previews. Download 0.0.1 manually and use a separate folder. There is no installer or automatic migration. Open your project copy from inside the preview so your usual file association can stay as it is.
 
-To check the file, compare its SHA-256 with the one in the text of the release:
-`Get-FileHash .\Ion-Setup-0.3.1-trial.exe` in PowerShell.
+## Try the editor
 
-## What your PC needs
+[Start here](Start%20here.txt) walks you through a short film. Both downloads include FFmpeg and EdgeTAM for cutouts. The OpenFX host is included, but finding and using third-party plugins in the editor is unfinished. No third-party plugins or Qwen model are included.
 
-- Windows 11, 64 bit. Windows 10 is not tried, and Windows on ARM neither.
-- A graphics card with a current driver. We tried it with a GeForce RTX 5070 Ti, and in parts with the much slower graphics unit inside a Ryzen 7 9800X3D. No other card is tried. We don't know the smallest PC that is enough.
-- About 250 MB for Ion, and more for your movies and for 3D light.
+[Connect Claude](Connect%20Claude.md) explains optional Claude Code chat, account requirements and what you share. The Codex, Antigravity and Grok Build program connections are for sign-in only in this preview. Connection options depend on the installed program and version.
 
-If Ion doesn't start or is slow on your PC, that is worth knowing: write to us.
+## Feedback and credits
 
-## Updates
+Tell **support@ionedit.com** your operating system, what you tried and what happened. Remove private information before sharing a report. Never include sign-in codes, tokens or keys.
 
-Ion looks here once a day for a newer version. It sends no name, no version and nothing about your PC or your film. GitHub sees your internet address, as with any page. Ion loads a new version only when you click, installs it only when you click again, and first checks that it comes from us.
-
-**If a new version doesn't start:** download an older `Ion-Setup` from [Releases](https://github.com/ionedit/ion/releases) and open it. It goes over the newer one. Your films and settings stay.
-
-## Known faults
-
-- In rare cases Ion closes by itself. Start it again: after some seconds it offers your unsaved work. Save often.
-- A full graphics card, for example because of a game, can stop an export. Ion then starts again with your film.
-- The AI looks at single pictures and not at the movement between them. Play the film yourself before you export it.
-- Films with path tracing can show grain. Many or detailed 3D objects are slow. Path tracing is off in new films.
-- Most of our own tests of the window ran on a Mac. On Windows we have not run all of them.
-- Tools marked "Experimental" can be wrong without a warning.
-
-Please read the [full list](Known%20faults.txt) before you begin. What your PC needs and what we have not tried stands in [Read me first](Read%20me%20first.txt).
-
-## Report a problem
-
-In Ion: Settings, "Help and about", "Report a problem", "Make a report". You see everything that is in the file and can take parts out. Save it and send it to **support@ionedit.com** with one sentence about what you did. Ion doesn't send the report itself.
-
-## Work of others in Ion
-
-Ion holds work of others. Their names and license texts are in `THIRD_PARTY.txt`, which lies beside every release and in the folder of Ion.
-
-Ion uses FFmpeg, as programs of its own, under the GNU LGPL. The exact source of the FFmpeg in each version, with the recipe of its build, is the file `FFmpeg-…-source.zip` beside that version.
-
-The source of Ion itself is not on this page.
+Ion is independent of the AI providers. See the included notices for third-party credits. Ion uses [FFmpeg](https://ffmpeg.org/) under the [GNU LGPL 2.1 or later](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html). The [release assets](https://github.com/ionedit/ion/releases/tag/v0.0.1) include the corresponding FFmpeg sources and build instructions for each platform.

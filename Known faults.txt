@@ -1,7 +1,23 @@
-ION ALPHA: KNOWN FAULTS
+ION 0.0.1  |  PRE-ALPHA LIMITS
 
-You don't have to report these, unless one of them stops your work. Everything else we would like to hear about.
+Use a duplicate of your project and its media. Keep a separate backup.
+This preview is a manual download. Keep any earlier installation intact.
 
+BOTH PLATFORMS
+
+- The OpenFX host is included. Plugin discovery in the editor is unfinished.
+  No third-party plugins or Qwen model are included.
+- Signing in through Codex, Antigravity or Grok Build does not enable chat
+  or film editing through those programs. Some installations are unsupported.
+- Cutouts can lose an edge or follow the wrong object. Review the whole clip.
+- Hardware encoding depends on your system. Test a short export first.
+- Windows and Mac workflows have not all been verified on the same projects.
+  Check fonts, media, effects, timing and audio on each computer.
+
+EARLIER WINDOWS FINDINGS TO WATCH FOR
+
+These reports come from prior testing. Some may still affect this preview.
+The keyboard shortcuts and graphics driver details below refer to Windows.
 
 YOUR WORK
 
