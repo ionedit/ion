@@ -1,8 +1,8 @@
-# Connect Codex to Ion 0.0.2
+# Connect Codex to Ion 0.0.3
 
 If you already signed in to Codex, go straight to step 3. This connection uses your eligible ChatGPT plan. The OpenAI API key connection is separate and has its own billing.
 
-1. Install [Codex CLI](https://learn.chatgpt.com/docs/cli) from OpenAI. This pre-alpha recognizes the verified Windows x64 binary from 0.179.0. On Apple silicon it requires a verified native build with isolated tools, starting with 0.179.0. Some installations and updates may be unsupported.
+1. Open **AI connections** and select **Codex**. If the command-line program is missing, review the prompt and choose **Download and install**. This pre-alpha recognizes the verified Windows x64 binary from 0.179.0. On Apple silicon it requires a verified native build with isolated tools, starting with 0.179.0. Some installations and updates may be unsupported.
 2. In Ion, open **AI connections** and select **Codex**. Sign in with ChatGPT in your browser. This can change the Codex account used by other apps on this computer. If you choose the device-code route, enter the code only on OpenAI's sign-in page.
 3. Click **Connect Codex**. If you see **Enable Codex** or **Open Codex connection**, use that button instead. You can also choose **Connect an AI**, then **OpenAI** and **With Codex**.
 4. Click **Choose for chat and editing**. If you use Crew, click **Switch from Crew to Codex** to work with Codex alone. Your Crew assignments are saved.

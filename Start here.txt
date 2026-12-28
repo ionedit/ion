@@ -1,4 +1,4 @@
-ION 0.0.2  |  YOUR FIRST SHORT FILM
+ION 0.0.3  |  YOUR FIRST SHORT FILM
 
 Open the preview as described in Read me first.txt. Use a new project
 and media you can share. Start with five seconds of video or a still image.

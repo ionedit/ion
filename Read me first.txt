@@ -1,11 +1,11 @@
-ION 0.0.2  |  PRE-ALPHA FOR EDITORS
+ION 0.0.3  |  PRE-ALPHA FOR EDITORS
 
 Save your work and make a backup of your project and media first.
 You can edit without connecting an AI.
 
 GET ION
 
-Open https://github.com/ionedit/ion/releases/tag/v0.0.2
+Open https://github.com/ionedit/ion/releases/tag/v0.0.3
 Choose the Windows EXE or Mac DMG. You do not need to unzip anything.
 
 The Windows installer and app are unsigned. The Mac disk image and app
@@ -20,21 +20,19 @@ enabled and report the message to support@ionedit.com.
 
 WINDOWS 11, X64
 
-Quit Ion. Run Ion-Setup-0.0.2-Windows-x64.exe, click Install and start
+Quit Ion. Run Ion-Setup-0.0.3-Windows-x64.exe, click Install and start
 Ion from the Start menu. To remove it, use Settings > Apps > Installed apps.
 Cutouts need the Microsoft Visual C++ x64 runtime, version 14.44 or later.
 
-If you have Ion 0.3.1, the version numbers have restarted. Setup can replace
-the original installation when you click Install. If Setup reports changed
-files, leave that installation intact. Contact support before making changes.
+Setup cannot directly replace the older 0.3.1 alpha. Contact support for help.
 
 APPLE SILICON, MACOS 15 OR LATER
 
-Quit Ion. Open Ion-0.0.2-macOS-arm64.dmg and drag Ion to the
+Quit Ion. Open Ion-0.0.3-macOS-arm64.dmg and drag Ion to the
 Applications shortcut. Eject the disk image. Open Ion from Applications.
 If Finder offers to replace an existing copy, keep a backup first.
 
-Updates are manual. Use the release page for future downloads.
+Install 0.0.3 manually once if you have 0.0.1 or 0.0.2. Ion then checks daily while open. You can also choose Settings > Help and about > Check for updates. You decide when to download and restart.
 
 HELP
 

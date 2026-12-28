@@ -1,9 +1,9 @@
-# Connect Claude Code to Ion 0.0.2
+# Connect Claude Code to Ion 0.0.3
 
 You can use the editor without signing in. Claude Code chat requires your own installation of Claude Code and an account with access. Usage counts against your account. Ion is independent of Anthropic.
 
-1. Install Claude Code using [Anthropic's setup instructions](https://code.claude.com/docs/en/setup). The Claude desktop app alone may not provide the command Ion needs.
-2. In Ion, open **AI connections**, choose **Connect an AI** and select **Claude Code**. Start sign-in and follow Anthropic's browser prompts.
+1. In **AI connections**, choose **Connect an AI** and select **Claude Code**. Ion checks for the command-line program. The Claude desktop app alone may not include it.
+2. If the program is missing, review the prompt and choose **Download and install**. You can choose **Not now** and keep editing. Once installed, choose **Sign in to Claude Code** and follow the browser prompts.
 3. If the browser finishes automatically, return to Ion. If it gives you a one-time code, use the instructions below.
 4. Check the connection in Ion before sending a message. If access is refused, check which account you selected and whether it has Claude Code access. Changing accounts can affect Claude Code in other apps.
 
