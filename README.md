@@ -4,6 +4,12 @@ Ion is a motion design editor. You can animate a title, import video and sound, 
 
 **Pre-alpha for editors.** Work on a copy of your project and its media. Keep the originals safe. Read the [known issues](Known%20faults.txt) before using a real project.
 
+![Watch movement inside the Ion editor](screenshots/watch-movement.jpg)
+
+![Lizard eye with animated keyframes inside the Ion editor](screenshots/lizard-eye.jpg)
+
+![Redcurrants inside the Ion editor](screenshots/redcurrants.jpg)
+
 ## Install Ion 0.0.3
 
 - [**Windows 11 x64 installer (.exe)**](https://github.com/ionedit/ion/releases/download/v0.0.3/Ion-Setup-0.0.3-Windows-x64.exe) — Run **Ion Setup**, choose **Install**, then open **Ion** from the Start menu.
