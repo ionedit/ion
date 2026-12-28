@@ -4,11 +4,19 @@ Ion is a motion design editor. You can animate a title, import video and sound, 
 
 **Pre-alpha for editors.** Work on a copy of your project and its media. Keep the originals safe. Read the [known issues](Known%20faults.txt) before using a real project.
 
-![Watch movement inside the Ion editor](screenshots/watch-movement.jpg)
+![Soir multi-layer path-traced project with 13 layers and 58 keyframes inside the Ion editor](screenshots/soir-editor.jpg)
+*Multi-layer 3D scene with path-traced lighting, 13 layers, 58 keyframes, and curve editing inside Ion.*
 
-![Lizard eye with animated keyframes inside the Ion editor](screenshots/lizard-eye.jpg)
+### Procedural Code layers *(in development — coming in upcoming builds)*
 
-![Redcurrants inside the Ion editor](screenshots/redcurrants.jpg)
+![Watch movement procedural Code layer with Effects panel open inside the Ion editor](screenshots/watch-movement.jpg)
+*Watch movement rendered inside Ion with a procedural WGSL Code effect (`Properties -> Effects -> Code`, 160 samples).*
+
+![Lizard eye procedural Code layer with animated keyframes and Effects panel inside the Ion editor](screenshots/lizard-eye.jpg)
+*Lizard eye rendered inside Ion with animated Code effect keyframes on the timeline (`144 samples`).*
+
+![Redcurrants procedural Code layer with Effects panel open inside the Ion editor](screenshots/redcurrants.jpg)
+*Redcurrants rendered inside Ion with a procedural WGSL Code effect (`192 samples`).*
 
 ## Install Ion 0.0.3
 
